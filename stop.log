@@ -1,0 +1,13 @@
+ALERT server=3 rule=LOGIN time_ns=7149433915741
+ALERT server=1 rule=ERROR time_ns=7149496068345
+SERVER 1 total=9 errors=5 warns=0 error_alerts=1 error_suppressed=0 login_alerts=0 login_suppressed=0
+SERVER 2 total=12 errors=4 warns=3 error_alerts=0 error_suppressed=0 login_alerts=0 login_suppressed=0
+SERVER 3 total=9 errors=2 warns=4 error_alerts=0 error_suppressed=0 login_alerts=1 login_suppressed=1
+SERVER 4 total=9 errors=4 warns=3 error_alerts=0 error_suppressed=0 login_alerts=0 login_suppressed=0
+SERVER 5 total=0 errors=0 warns=0 error_alerts=0 error_suppressed=0 login_alerts=0 login_suppressed=0
+SERVER 6 total=0 errors=0 warns=0 error_alerts=0 error_suppressed=0 login_alerts=0 login_suppressed=0
+SERVER 7 total=0 errors=0 warns=0 error_alerts=0 error_suppressed=0 login_alerts=0 login_suppressed=0
+SERVER 8 total=0 errors=0 warns=0 error_alerts=0 error_suppressed=0 login_alerts=0 login_suppressed=0
+SERVER 9 total=0 errors=0 warns=0 error_alerts=0 error_suppressed=0 login_alerts=0 login_suppressed=0
+SERVER 10 total=0 errors=0 warns=0 error_alerts=0 error_suppressed=0 login_alerts=0 login_suppressed=0
+SUMMARY accepted=39 processed=39 peak=2 interrupted=1 failed=0 seconds=1.211289 cpu_seconds=0.090481 rss_kb=3464

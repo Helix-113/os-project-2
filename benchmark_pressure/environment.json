@@ -1,0 +1,40 @@
+{
+  "project": ".",
+  "output": "benchmark_pressure",
+  "servers": [
+    10
+  ],
+  "workers": [
+    1,
+    4,
+    8
+  ],
+  "capacities": [
+    1,
+    16,
+    256
+  ],
+  "records": 50000,
+  "trials": 5,
+  "warmups": 1,
+  "seed": 123,
+  "delay_us": 0,
+  "timeout": 180,
+  "profile": "rich",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cpu_quota": null,
+  "memory_limit": null,
+  "cpu_model": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "binary_sha256": {
+    "bin/collector": "6406eafdc8b289135818edb1fc203f80318f54b204ec9b5d7b388c652175bc72",
+    "bin/loggen": "65c0bccad81cf2b73186091c2ae6f2041083614c800f4c9450dc1ffa26adf837"
+  },
+  "work_us": 0,
+  "note": "Collector CPU/RSS only; wall time includes startup and transport; alert times depend on scheduling."
+}
